@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E6F2D59-D346-4E2F-BA71-234B8F5C7C88}|WhileLoops\\WhileLoops.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\WhileLoops\\WhileLoops.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2E6F2D59-D346-4E2F-BA71-234B8F5C7C88}|WhileLoops\\WhileLoops.vcxproj|solutionrelative:WhileLoops\\WhileLoops.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{712BD148-3E12-4E19-818B-45A79C802834}|ForLoops\\ForLoops.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\ForLoops\\ForLoops.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{712BD148-3E12-4E19-818B-45A79C802834}|ForLoops\\ForLoops.vcxproj|solutionrelative:ForLoops\\ForLoops.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB27F145-0BB3-41B8-B4CE-CDC25E986213}|CurrencyConverter\\CurrencyConverter.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\CurrencyConverter\\CurrencyConverter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BB27F145-0BB3-41B8-B4CE-CDC25E986213}|CurrencyConverter\\CurrencyConverter.vcxproj|solutionrelative:CurrencyConverter\\CurrencyConverter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3463F4E-BA95-4C2E-AB07-5DDF0089B631}|Calculator\\Calculator.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\Calculator\\Calculator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C3463F4E-BA95-4C2E-AB07-5DDF0089B631}|Calculator\\Calculator.vcxproj|solutionrelative:Calculator\\Calculator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11AE88EF-9090-4053-87C9-684CD8FD2BE8}|GreetingByFirstName\\GreetingByFirstName.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\GreetingByFirstName\\GreetingByFirstName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11AE88EF-9090-4053-87C9-684CD8FD2BE8}|GreetingByFirstName\\GreetingByFirstName.vcxproj|solutionrelative:GreetingByFirstName\\GreetingByFirstName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C91058D9-1FD7-4513-85C3-D3C70A33440E}|Using variables\\Using variables.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\Using variables\\Using variables.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C91058D9-1FD7-4513-85C3-D3C70A33440E}|Using variables\\Using variables.vcxproj|solutionrelative:Using variables\\Using variables.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0C2DF83-38C0-4FD4-942B-025CF6C0A3EF}|WritingOnTheConsole\\WritingOnTheConsole.vcxproj|C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\WritingOnTheConsole\\WritingOnTheConsole.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0C2DF83-38C0-4FD4-942B-025CF6C0A3EF}|WritingOnTheConsole\\WritingOnTheConsole.vcxproj|solutionrelative:WritingOnTheConsole\\WritingOnTheConsole.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WhileLoops.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\WhileLoops\\WhileLoops.cpp",
+              "RelativeDocumentMoniker": "WhileLoops\\WhileLoops.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\WhileLoops\\WhileLoops.cpp*",
+              "RelativeToolTip": "WhileLoops\\WhileLoops.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T13:46:19.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ForLoops.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\ForLoops\\ForLoops.cpp",
+              "RelativeDocumentMoniker": "ForLoops\\ForLoops.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\ForLoops\\ForLoops.cpp",
+              "RelativeToolTip": "ForLoops\\ForLoops.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T13:33:53.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CurrencyConverter.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\CurrencyConverter\\CurrencyConverter.cpp",
+              "RelativeDocumentMoniker": "CurrencyConverter\\CurrencyConverter.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\CurrencyConverter\\CurrencyConverter.cpp",
+              "RelativeToolTip": "CurrencyConverter\\CurrencyConverter.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T12:57:57.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Calculator.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\Calculator\\Calculator.cpp",
+              "RelativeDocumentMoniker": "Calculator\\Calculator.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\Calculator\\Calculator.cpp",
+              "RelativeToolTip": "Calculator\\Calculator.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T12:41:04.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GreetingByFirstName.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\GreetingByFirstName\\GreetingByFirstName.cpp",
+              "RelativeDocumentMoniker": "GreetingByFirstName\\GreetingByFirstName.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\GreetingByFirstName\\GreetingByFirstName.cpp",
+              "RelativeToolTip": "GreetingByFirstName\\GreetingByFirstName.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T12:39:19.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Using variables.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\Using variables\\Using variables.cpp",
+              "RelativeDocumentMoniker": "Using variables\\Using variables.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\Using variables\\Using variables.cpp",
+              "RelativeToolTip": "Using variables\\Using variables.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T12:33:55.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WritingOnTheConsole.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\WritingOnTheConsole\\WritingOnTheConsole.cpp",
+              "RelativeDocumentMoniker": "WritingOnTheConsole\\WritingOnTheConsole.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u044A\u0440\\Desktop\\C\u002B\u002B apps\\CPPBasics\\WritingOnTheConsole\\WritingOnTheConsole.cpp",
+              "RelativeToolTip": "WritingOnTheConsole\\WritingOnTheConsole.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T12:31:46.677Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

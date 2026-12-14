@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Calculator/Calculator.vcxproj" Id="c3463f4e-ba95-4c2e-ab07-5ddf0089b631" />
+  <Project Path="CurrencyConverter/CurrencyConverter.vcxproj" Id="bb27f145-0bb3-41b8-b4ce-cdc25e986213" />
+  <Project Path="ForLoops/ForLoops.vcxproj" Id="712bd148-3e12-4e19-818b-45a79c802834" />
+  <Project Path="GreetingByFirstName/GreetingByFirstName.vcxproj" Id="11ae88ef-9090-4053-87c9-684cd8fd2be8" />
+  <Project Path="Using variables/Using variables.vcxproj" Id="c91058d9-1fd7-4513-85c3-d3c70a33440e" />
+  <Project Path="WhileLoops/WhileLoops.vcxproj" Id="2e6f2d59-d346-4e2f-ba71-234b8f5c7c88" />
+  <Project Path="WritingOnTheConsole/WritingOnTheConsole.vcxproj" Id="d0c2df83-38c0-4fd4-942b-025cf6c0a3ef" />
+</Solution>
